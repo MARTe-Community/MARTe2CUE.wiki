@@ -405,3 +405,4 @@ RTApp: States: Running: Threads: Thread0: {
 ```
 The file has similar 110 lines long and it has similar structure of the python example
 
+**A notable difference** is that if in the `CUE` configuration one makes a simple mistake, change the type of `DDB0.Level` to `float32`, the `MARTe2CUE` fail to build because it **detects an error** in the `FileIn` `IOGAM` whle `MARTe2-python` will still create a configuration that will **fail** at run time.
